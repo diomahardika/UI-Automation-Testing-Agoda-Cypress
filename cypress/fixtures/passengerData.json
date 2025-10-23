@@ -1,0 +1,14 @@
+{
+  "flyingFrom": "Jakarta",
+  "flyingTo": "Singapore",
+  "firstName": "John",
+  "lastName": "Chena",
+  "email": "john.chena@gmail.com",
+  "country": "Indonesia",
+  "phoneNumber": 8123456789,
+  "dateOfBirth": {
+    "day": 10,
+    "month": "Jan",
+    "year": 2004
+  }
+}
